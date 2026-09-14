@@ -5,7 +5,7 @@ I am a second-year student in the [Bachelor's Degree in Genomic Sciences](https:
 ---
 ## Research 🔭
 
-I am very interested in **systems biology**, at this time, I participate in research projects such as:
+I am into **systems biology**, at this time, I participate in research projects such as:
 
  - Organizational landscape of networks of complex systems from different domains (biological, social, economic, etc...) with the aim of discovering structural or topological properties that define each one.
  - Here I will describe new projects when they introduce me.
@@ -13,7 +13,7 @@ I am very interested in **systems biology**, at this time, I participate in rese
 ---
 ## Interests 🤔
  - I am very interested in Machine Learning models that predict biological regulatory networks from expression data.
- - I am also interested in probability models, network theory, multiomics integration and solving the problems that distance us from the era of Big Data.
+ - I am also getting instructed in probability models, network theory, multiomics integration and solving the problems that distance us from the era of Big Data.
 
 ---
 ## Technical skills ⚡
