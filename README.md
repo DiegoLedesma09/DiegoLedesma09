@@ -56,7 +56,9 @@ I love studying and learning, but other than that, I really like cats, Mexican f
 ---
 ## Contact me 📫
 **Email:** diegolg@lcg.unam.mx
+
 **Email:** diego.ledesma.gal@gmail.com
+
 **Github:** DiegoLedesma09 
 
 </div>
