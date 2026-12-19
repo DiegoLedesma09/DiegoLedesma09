@@ -20,14 +20,18 @@ I am into **systems biology**, at this time, I participate in research projects 
 I am educating myself in various skills, I do not consider myself an expert, but I will soon improve :)
 
 <div align="center">
+
+   **Advanced proficiency:**
+   <br>
+   <img src="https://skillicons.dev/icons?i=py" alt="Intermediate Skills" />
   
    **Intermediate proficiency:**
     <br>
-    <img src="https://skillicons.dev/icons?i=py,bash" alt="Intermediate Skills" />
+    <img src="https://skillicons.dev/icons?i=r,bash" alt="Intermediate Skills" />
 
    **Elementary proficiency:**
     <br>
-    <img src="https://skillicons.dev/icons?i=r,cpp" alt="Elementary Skills" />
+    <img src="https://skillicons.dev/icons?i=cpp" alt="Elementary Skills" />
     <img src="https://img.shields.io/badge/Cython-F7A41D?style=for-the-badge&logo=cython&logoColor=black" height="48" alt="Cython" />
 
 <div align="left">
